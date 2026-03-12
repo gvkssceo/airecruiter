@@ -30,7 +30,7 @@ def _get_api_key() -> str:
     """Read OpenAI API key from env; raise HTTPException if missing."""
     api_key = (
         os.environ.get("OPENAI_API_KEY")
-        or os.environ.get("\ufeffOPENAI_API_KEY")
+        or os.environ.get("OPENAI_API_KEY")
     )
     api_key = (api_key or "").strip()
     if not api_key:
