@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Outfit:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply antialiased text-slate-900 bg-slate-100 min-h-screen;
+  font-family: 'DM Sans', system-ui, sans-serif;
+}
+
+/* Circular progress stroke */
+.score-ring {
+  transform: rotate(-90deg); /* Start from top */
+}
